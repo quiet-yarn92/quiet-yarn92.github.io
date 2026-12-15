@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>祼男照片_男性人像摄影作品集_祼男照片艺术写真资讯</title>
+<meta name="description" content="祼男照片主题站，汇集男性人像摄影作品集、祼男照片艺术写真解析、拍摄技巧与审美点评，呈现自然真实的男性体态与光影表达。">
+<meta name="keywords" content="祼男照片,男性人像摄影,祼男照片写真,男性体态摄影,男性艺术写真">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5d62;
+  --brand-dark:#1f4247;
+  --brand-soft:#dbeae8;
+  --accent:#c9713a;
+  --accent-soft:#f7e6d8;
+  --ink:#1d2528;
+  --ink-2:#425055;
+  --muted:#77878c;
+  --line:#e2e9e8;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,66,71,.09);
+  --shadow-lg:0 16px 44px rgba(31,66,71,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+ul,ol{padding-left:1.2em;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem);}
+p{margin:0 0 1em;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:999;}
+.skip:focus{left:.5em;top:.5em;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.06em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--card);border:1px solid var(--line);border-radius:10px;
+  width:2.7rem;height:2.4rem;cursor:pointer;color:var(--brand-dark);font-size:1.2rem;
+}
+.nav-toggle:hover{border-color:var(--brand);}
+.main-nav{display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto;}
+.main-nav a{
+  padding:.45rem .75rem;border-radius:9px;font-size:.94rem;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;
+  background:
+    linear-gradient(120deg,rgba(31,66,71,.92),rgba(47,93,98,.78) 60%,rgba(201,113,58,.55)),
+    url("https://images.unsplash.com/photo-1517824806704-9040b037703b?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  color:#fff;padding:clamp(3rem,8vw,6rem) 1.1rem clamp(3rem,7vw,5rem);
+}
+.hero-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.05rem);
+  letter-spacing:.01em;
+  margin-bottom:.7rem;
+}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#e8f2f0;max-width:34em;}
+.hero-tags{display:flex;gap:.55rem;flex-wrap:wrap;margin:1.3rem 0 1.6rem;}
+.hero-tags span{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.32rem .8rem;border-radius:999px;font-size:.85rem;letter-spacing:.02em;
+}
+.hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:11px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(201,113,58,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(201,113,58,.45);color:#fff;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:#fff;color:var(--brand-dark);}
+.hero-figure{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.32);
+  box-shadow:0 22px 50px rgba(0,0,0,.3);
+  background:#0f2427;
+}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  padding:.6rem .85rem;font-size:.8rem;color:#cfe0de;background:rgba(15,36,39,.7);
+}
+
+/* ---------- layout ---------- */
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.1rem;}
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-head{max-width:56em;margin-bottom:1.6rem;}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.18em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-2);font-size:.99rem;}
+
+/* ---------- stats ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.stat{text-align:center;padding:.4rem .2rem;}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-dark);letter-spacing:.02em;}
+.stat span{font-size:.86rem;color:var(--muted);}
+
+/* ---------- value grid ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--brand-soft);}
+.card h3{margin-bottom:.5rem;color:var(--brand-dark);}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0;}
+.card .ico{
+  width:2.6rem;height:2.6rem;border-radius:10px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.25rem;margin-bottom:.8rem;
+}
+
+/* ---------- gallery / filter ---------- */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.chip[aria-pressed="true"]{box-shadow:0 0 0 3px var(--brand-soft);}
+
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.photo{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.photo:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);}
+.photo .thumb{position:relative;overflow:hidden;background:#e9f0ef;}
+.photo .thumb img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s;}
+.photo:hover .thumb img{transform:scale(1.06);}
+.photo .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(31,66,71,.85);color:#fff;
+  font-size:.74rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.photo-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1;}
+.photo-body h3{font-size:1.03rem;margin-bottom:.4rem;}
+.photo-body p{font-size:.9rem;color:var(--ink-2);flex:1;}
+.photo-actions{
+  display:flex;gap:.5rem;align-items:center;margin-top:.7rem;padding-top:.7rem;
+  border-top:1px dashed var(--line);
+}
+.act{
+  display:inline-flex;align-items:center;gap:.34rem;background:transparent;border:1px solid var(--line);
+  border-radius:9px;padding:.32rem .62rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft);}
+.act.liked{color:var(--accent);border-color:var(--accent);background:var(--accent-soft);}
+.act.saved{color:var(--brand-dark);border-color:var(--brand);background:var(--brand-soft);}
+.empty-note{
+  grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+
+/* ---------- timeline ---------- */
+.timeline{position:relative;padding-left:1.4rem;border-left:2px solid var(--brand-soft);}
+.timeline li{list-style:none;margin-bottom:1.5rem;position:relative;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.73rem;top:.55rem;width:.62rem;height:.62rem;
+  border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);
+}
+.timeline time{display:block;font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em;}
+.timeline h3{font-size:1rem;margin:.2rem 0 .3rem;}
+.timeline p{font-size:.92rem;color:var(--ink-2);margin:0;}
+
+/* ---------- faq ---------- */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .mark{flex:0 0 auto;transition:transform .25s;color:var(--accent);font-size:1.2rem;line-height:1;}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:34rem;padding-bottom:1rem;}
+.faq-a p{font-size:.94rem;color:var(--ink-2);margin:0;}
+
+/* ---------- highlight photo ---------- */
+.feature{
+  display:grid;grid-template-columns:.95fr 1.05fr;gap:1.6rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:20px;
+  padding:clamp(1.2rem,3vw,2.2rem);box-shadow:var(--shadow);
+}
+.feature img{border-radius:16px;aspect-ratio:5/4;object-fit:cover;width:100%;}
+.feature .ftext h2{margin-bottom:.7rem;}
+.feature .ftext p{color:var(--ink-2);font-size:.96rem;}
+.feature-meta{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem;}
+.feature-meta span{
+  font-size:.82rem;background:var(--brand-soft);color:var(--brand-dark);
+  padding:.24rem .7rem;border-radius:999px;font-weight:600;
+}
+
+/* ---------- quote ---------- */
+.quote{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#eaf4f2;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem);
+  text-align:center;
+}
+.quote blockquote{margin:0;font-size:clamp(1.05rem,2vw,1.32rem);line-height:1.85;}
+.quote cite{display:block;margin-top:1rem;font-size:.9rem;color:#bcd6d2;font-style:normal;}
+
+/* ---------- form ---------- */
+.subscribe{
+  display:grid;grid-template-columns:1fr auto;gap:.8rem;max-width:36rem;margin-top:1.1rem;
+}
+.subscribe input{
+  padding:.78rem 1rem;border-radius:11px;border:1px solid var(--line);font-size:.95rem;
+  font-family:inherit;background:#fff;color:var(--ink);
+}
+.subscribe input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft);}
+.form-msg{font-size:.88rem;margin-top:.7rem;min-height:1.2em;color:var(--brand-dark);font-weight:600;}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:#16302f;color:#c7d8d6;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer a{color:#c7d8d6;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer p{font-size:.9rem;color:#a8bdbb;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa8a6;
+}
+
+/* ---------- to-top / toast ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:1px solid var(--brand-soft);
+  background:var(--card);color:var(--brand-dark);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:grid;place-items:center;
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--brand);color:#fff;}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,1.4rem);
+  background:#16302f;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:.28s;z-index:80;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* ---------- media queries ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-figure{max-width:520px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .gallery{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .feature{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    display:none;width:100%;flex-direction:column;gap:.2rem;margin:0;
+    padding:.5rem 0 .8rem;border-top:1px solid var(--line);
+  }
+  .main-nav.open{display:flex;}
+  .main-nav a{padding:.6rem .7rem;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  section{padding:2rem 0;}
+  .grid-2{grid-template-columns:1fr;}
+  .subscribe{grid-template-columns:1fr;}
+  .subscribe button{width:100%;}
+}
+@media (max-width:560px){
+  .grid-3{grid-template-columns:1fr;}
+  .gallery{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero{padding:2.4rem 1rem;}
+  .photo-actions{flex-wrap:wrap;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>祼男照片</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">关于本站</a>
+      <a href="#approach">拍摄理念</a>
+      <a href="#gallery">作品集</a>
+      <a href="#method">布光与姿态</a>
+      <a href="#timeline">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="intro" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <h1 id="heroTitle">祼男照片：以光影记录真实男性体态的影像档案</h1>
+        <p class="lead">「祼男照片」是一个专注男性人像与体态表达的摄影内容平台。我们相信身体本身就是叙事，从日常质感到场景化的男性写真，每一组祼男照片都坚持自然光优先、姿态真实、后期克制的原则，让影像回到人本身。</p>
+        <div class="hero-tags">
+          <span>自然光人像</span>
+          <span>男性体态</span>
+          <span>黑白胶片</span>
+          <span>棚拍布光</span>
+          <span>生活方式写真</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#gallery">浏览作品集</a>
+          <a class="btn btn-ghost" href="#approach">了解拍摄理念</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=70" alt="侧光下男性肩背轮廓的祼男照片，展现自然体态与皮肤质感" loading="eager" width="900" height="1125">
+        <figcaption>侧逆光 · 男性肩背轮廓 · 自然光拍摄</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section aria-label="平台数据概览" style="padding-top:1.6rem;">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>860+</b><span>已归档祼男照片</span></div>
+        <div class="stat"><b>12</b><span>签约合作摄影师</span></div>
+        <div class="stat"><b>38</b><span>主题拍摄企划</span></div>
+        <div class="stat"><b>9.4</b><span>读者平均评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPROACH -->
+  <section id="approach" aria-labelledby="approachTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Approach</span>
+        <h2 id="approachTitle">我们如何理解一组好的祼男照片</h2>
+        <p>器材只是入口，判断一张男性人像是否成立，看的是光线与身体之间是否形成了关系。以下三条原则贯穿本站所有祼男照片的拍摄与筛选流程。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◐</div>
+          <h3>光线先于姿态</h3>
+          <p>硬光制造骨骼线条，软光塑造肌肉体积。我们优先寻找有方向的窗光与棚内单灯，让祼男照片中的明暗过渡承担大部分叙事，而不是依靠夸张表情或道具堆叠。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◑</div>
+          <h3>姿态来自呼吸</h3>
+          <p>拍摄现场会先让模特站立静止三十秒，观察自然的重心分布。真实的祼男照片往往诞生于放松肩颈之后：手臂自然垂落、脊柱微微旋转，比刻意摆出的姿势更有说服力。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◒</div>
+          <h3>后期只做减法</h3>
+          <p>皮肤保留毛孔与细微疤痕，肌肉不刻意液化。我们相信祼男照片的价值在于可辨识的真实感，过度磨皮与过度锐化都会削弱影像的可信度与观看层次。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE -->
+  <section aria-labelledby="featureTitle" style="padding-top:0;">
+    <div class="wrap">
+      <div class="feature">
+        <figure style="margin:0;">
+          <img src="https://images.unsplash.com/photo-1552374196-c4e7ffc6e126?auto=format&fit=crop&w=1000&q=70" alt="窗边逆光拍摄的男性上半身祼男照片，肩颈线条清晰，背景为浅色墙面" loading="lazy" width="1000" height="800">
+        </figure>
+        <div class="ftext">
+          <span class="kicker" style="display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.18em;color:var(--accent);margin-bottom:.5rem;">本期企划</span>
+          <h2 id="featureTitle">窗边三十分钟：一间老房的自然光实验</h2>
+          <p>这组祼男照片拍摄于一间朝西的老式住宅，拍摄窗口只有下午三点到四点之间。摄影师只保留了一支手持测光表，让模特在窗前三步范围内移动，观察光斑如何从锁骨滑到腰线。</p>
+          <p>整组照片共选出十八张，全部为自然光、无补光板、无后期局部调整。我们希望它呈现出男性人像摄影里少见的松弛感：不是健身房式的体态展示，而是日常身体与日常光线的一次正常相遇。</p>
+          <div class="feature-meta">
+            <span>自然光</span><span>35mm 定焦</span><span>黑白转制</span><span>18 张精选</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Portfolio</span>
+        <h2 id="galleryTitle">祼男照片作品集 · 按风格筛选</h2>
+        <p>点击下方标签即可按风格筛选作品。每张祼男照片都附有拍摄说明，支持点赞与收藏，状态会即时保存在当前页面。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品风格筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部作品</button>
+        <button class="chip" data-filter="natural" aria-pressed="false">自然光</button>
+        <button class="chip" data-filter="studio" aria-pressed="false">棚拍布光</button>
+        <button class="chip" data-filter="mono" aria-pressed="false">黑白胶片</button>
+        <button class="chip" data-filter="life" aria-pressed="false">生活方式</button>
+      </div>
+
+      <div class="gallery" id="galleryGrid">
+        <article class="photo" data-cat="natural">
+          <div class="thumb">
+            <span class="tag">自然光</span>
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=70" alt="男性侧脸与肩部特写的祼男照片，窗光从左侧进入形成柔和明暗边界" loading="lazy" width="800" height="600">
+          </div>
+          <div class="photo-body">
+            <h3>晨光肩线</h3>
+            <p>清晨七点的东向窗，模特背对光源，肩胛骨轮廓在柔和逆光中被勾出。这张祼男照片保留了皮肤上细微的汗毛反光。</p>
+            <div class="photo-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ <span class="num">128</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="photo" data-cat="studio">
+          <div class="thumb">
+            <span class="tag">棚拍布光</span>
+            <img src="https://images.unsplash.com/photo-1521119989659-a83eee488004?auto=format&fit=crop&w=800&q=70" alt="影棚单灯侧逆光拍摄的男性全身祼男照片，轮廓光勾出背肌与腰线" loading="lazy" width="800" height="600">
+          </div>
+          <div class="photo-body">
+            <h3>单灯轮廓</h3>
+            <p>使用一支带格栅的柔光箱置于模特右后方，黑色背景吸光。祼男照片的层次完全依赖轮廓光与皮肤反射的强弱差。</p>
+            <div class="photo-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ <span class="num">214</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="photo" data-cat="mono">
+          <div class="thumb">
+            <span class="tag">黑白胶片</span>
+            <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=800&q=70" alt="黑白胶片质感的男性半身祼男照片，颗粒明显，面部处于阴影中" loading="lazy" width="800" height="600">
+          </div>
+          <div class="photo-body">
+            <h3>颗粒与呼吸</h3>
+            <p>400 度黑白胶片直出扫描，保留乳剂层的不规则颗粒。这张祼男照片刻意压暗面部，让视线落在胸口与手臂的明暗结构上。</p>
+            <div class="photo-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ <span class="num">167</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="photo" data-cat="life">
+          <div class="thumb">
+            <span class="tag">生活方式</span>
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=800&q=70" alt="室内生活场景中的男性祼男照片，模特靠在木墙边，环境光偏暖" loading="lazy" width="800" height="600">
+          </div>
+          <div class="photo-body">
+            <h3>木墙与午后</h3>
+            <p>拍摄于傍晚的老屋，模特自然靠在木墙边，没有任何指导动作。祼男照片中的暖色环境光来自对面的残阳反射。</p>
+            <div class="photo-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ <span class="num">96</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="photo" data-cat="studio">
+          <div class="thumb">
+            <span class="tag">棚拍布光</span>
+            <img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=800&q=70" alt="影棚硬光拍摄的男性肩颈特写祼男照片，阴影边界锐利" loading="lazy" width="800" height="600">
+          </div>
+          <div class="photo-body">
+            <h3>硬光边缘</h3>
+            <p>裸灯直打配合黑色挡板，制造高对比的硬边阴影。祼男照片的观看重点转移到了明暗边界的锐利度与肌肉转折的清晰度。</p>
+            <div class="photo-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ <span class="num">143</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="photo" data-cat="natural">
+          <div class="thumb">
+            <span class="tag">自然光</span>
+            <img src="https://images.unsplash.com/photo-1463453091185-61582044d556?auto=format&fit=crop&w=800&q=70" alt="户外阴天环境下的男性祼男照片，云层散射光使皮肤过渡柔和均匀" loading="lazy" width="800" height="600">
+          </div>
+          <div class="photo-body">
+            <h3>阴天散光</h3>
+            <p>厚云层相当于一块巨大的柔光板。摄影师在河岸找到一片无遮挡区域，让祼男照片中的身体接受均匀而平静的散射光。</p>
+            <div class="photo-actions">
+              <button class="act like" type="button" aria-pressed="false">♥ <span class="num">118</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-note" id="emptyNote" hidden>当前筛选条件下暂无作品，请切换其他标签查看。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section id="method" aria-labelledby="methodTitle" style="background:#eef4f3;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Craft</span>
+        <h2 id="methodTitle">一拍即合：祼男照片的布光与姿态要点</h2>
+        <p>把一张祼男照片从想法变成成片，通常要经过位置选择、光线判断、姿态微调与裁剪选择四个步骤。下面是我们沉淀下来的实操经验。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>先看影子，再摆身体</h3>
+          <p>到场后不要立刻开拍。先让模特站到预定位置，观察影子落在墙面上的形状：影子边缘清晰说明主光偏硬，适合强调骨点；影子边缘模糊则适合表现肌肉体积。祼男照片的成败往往在开机前就已决定。</p>
+        </article>
+        <article class="card">
+          <h3>三点布光的简化版本</h3>
+          <p>一支主光、一块反光板、一块黑旗，足以完成大多数棚拍男性人像。主光负责结构，反光板负责暗部细节，黑旗负责控制轮廓光外溢。祼男照片里多余的补光只会让皮肤失去质感。</p>
+        </article>
+        <article class="card">
+          <h3>让手离开镜头</h3>
+          <p>新手最常见的失误是让模特的手在画面中占据过多注意力。建议先让手臂自然下垂或搭在腰后，把构图重点交还给躯干与肩线。一张克制的祼男照片，通常没有多余的手部动作。</p>
+        </article>
+        <article class="card">
+          <h3>裁剪即叙事</h3>
+          <p>同一张祼男照片，裁到锁骨以上是安静的肖像，裁到腰线以下是身体研究，裁到全身则进入环境关系。摄影师应当在拍摄时就想好最终裁剪，而不是拍完再决定。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">News</span>
+        <h2 id="timelineTitle">平台动态与影像资讯</h2>
+        <p>关于祼男照片的企划进展、展览合作与摄影师访谈，我们按时间顺序持续更新。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-11-22">2026 年 11 月</time>
+          <h3>冬季「暖光」企划启动</h3>
+          <p>新一期祼男照片企划聚焦冬季室内暖光，参与摄影师将在同一栋老洋房内各自完成一组三十分钟限时拍摄，最终形成对照式的系列作品。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-08">2026 年 10 月</time>
+          <h3>黑白胶片专题上线</h3>
+          <p>收录九位摄影师的胶片祼男照片共一百四十余张，同步发布扫描设备与冲洗工艺说明，帮助读者分辨不同港口的黑白层次差异。</p>
+        </li>
+        <li>
+          <time datetime="2026-08-19">2026 年 8 月</time>
+          <h3>与独立空间合作的群展</h3>
+          <p>由本站策划的男性人像群展在城市旧厂房空间展出，现场以大幅面输出呈现祼男照片的皮肤细节，并配有摄影师对谈录音。</p>
+        </li>
+        <li>
+          <time datetime="2026-06-05">2026 年 6 月</time>
+          <h3>自然光工作坊开放报名</h3>
+          <p>面向有一定基础的摄影爱好者，工作坊以窗光与墙面反射为核心课题，现场练习如何在有限空间内完成有层次的男性体态写真。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section aria-label="编辑寄语" style="padding-top:0;">
+    <div class="wrap">
+      <div class="quote">
+        <blockquote>“好的祼男照片不是展示身体，而是让人愿意多看几秒，去辨认光线落在皮肤上的具体方式。”</blockquote>
+        <cite>— 本站影像编辑组</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于祼男照片的常见问题</h2>
+        <p>以下问题整理自读者来信与工作坊现场提问，点击标题可展开查看回答。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">拍摄祼男照片一定要用专业影棚吗？<span class="mark" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>不一定。约七成作品诞生于普通住宅的窗边与走廊。只要找到方向明确的光源，再用一块白色卡纸补暗部，就能完成结构清晰的男性人像。棚拍的优势在于可控，而不是必要条件。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">黑白和彩色，哪种更适合表现男性体态？<span class="mark" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>黑白更容易让观看者关注形体与光影结构，适合肌肉线条明显、背景较为复杂的场景；彩色则能传达皮肤血色与环境温度，适合生活气息浓厚的祼男照片。两种没有高下之分，取决于你想让观众先看到什么。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">没有健身基础的人可以拍祼男照片吗？<span class="mark" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>完全可以。体态不是唯一标准，肩颈姿态、呼吸节奏与与镜头的信任关系，往往比肌肉围度更能撑起一张照片。我们的作品集中有相当比例的模特并无长期训练习惯。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何判断一组祼男照片是否过度修图？<span class="mark" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>观察三个位置：颈部锁骨处的皮纹是否还在、手肘与膝盖的关节阴影是否自然、以及皮肤高光是否出现不合理的塑料感。一旦高光失去渐变层次，通常意味着局部调整过度。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">投稿需要提供哪些资料？<span class="mark" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>请准备六至十五张成片、拍摄说明、设备与布光备注，以及模特授权确认。我们会在十个工作日内完成初审，通过后会与你沟通排版与文字说明的细节。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contactTitle" style="background:#eef4f3;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Join</span>
+        <h2 id="contactTitle">订阅影像简报 · 获取最新祼男照片企划</h2>
+        <p>每月两封邮件，包含新上线作品集、摄影师访谈与工作坊开放通知。我们不会分享你的邮箱地址。</p>
+      </div>
+      <form class="subscribe" id="subForm" novalidate>
+        <label for="email" style="position:absolute;left:-9999px;">邮箱地址</label>
+        <input type="email" id="email" name="email" placeholder="请输入你的邮箱地址" autocomplete="email" required>
+        <button class="btn btn-primary" type="submit">立即订阅</button>
+      </form>
+      <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>祼男照片</h3>
+        <p>专注男性人像与体态表达的影像内容平台。我们以自然光优先、姿态真实、后期克制为原则，持续收录与解析优质祼男照片，记录属于当代的身体审美。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#intro">关于本站</a></li>
+          <li><a href="#approach">拍摄理念</a></li>
+          <li><a href="#gallery">作品集</a></li>
+          <li><a href="#method">布光与姿态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>专题标签</h3>
+        <ul>
+          <li><a href="#gallery">自然光人像</a></li>
+          <li><a href="#gallery">棚拍布光</a></li>
+          <li><a href="#gallery">黑白胶片</a></li>
+          <li><a href="#gallery">生活方式写真</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#timeline">平台动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">投稿与订阅</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 祼男照片 · 影像内容平台 · 全部作品版权归原作者所有</span>
+      <span>站内图片仅作风格示意，请尊重模特与摄影师权益</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 作品筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var photos = Array.prototype.slice.call(document.querySelectorAll('.photo'));
+  var emptyNote = document.getElementById('emptyNote');
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      var f = chip.getAttribute('data-filter');
+      chips.forEach(function (c) {
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed', 'false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed', 'true');
+      var visible = 0;
+      photos.forEach(function (p) {
+        var match = (f === 'all' || p.getAttribute('data-cat') === f);
+        p.style.display = match ? '' : 'none';
+        if (match) visible++;
+      });
+      emptyNote.hidden = visible !== 0;
+      showToast('已筛选：' + (f === 'all' ? '全部作品' : chip.textContent.trim()));
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.act.like').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var num = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', String(liked));
+      var base = parseInt(num.getAttribute('data-base') || num.textContent, 10);
+      num.setAttribute('data-base', String(base));
+      num.textContent = String(liked ? base + 1 : base);
+      showToast(liked ? '已点赞这张祼男照片' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', String(saved));
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function (q) {
+    q.addEventListener('click', function () {
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', String(open));
+    });
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subForm');
+  var email = document.getElementById('email');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var val = email.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
+      msg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      msg.style.color = '#a8412a';
+      email.focus();
+      return;
+    }
+    msg.style.color = '';
+    msg.textContent = '订阅成功，我们会把最新祼男照片企划发送到 ' + val;
+    showToast('订阅成功，感谢关注');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    toTop.classList.toggle('show', window.scrollY > 380);
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "name": "祼男照片",
+      "url": "https://example.com/",
+      "description": "专注男性人像与体态表达的影像内容平台，收录祼男照片作品集、拍摄技巧与审美解析。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "祼男照片影像内容平台",
+      "url": "https://example.com/",
+      "description": "以自然光优先、姿态真实、后期克制为原则的男性人像摄影内容平台。"
+    },
+    {
+      "@type": "CollectionPage",
+      "name": "祼男照片作品集",
+      "url": "https://example.com/#gallery",
+      "isPartOf": { "@id": "https://example.com/#website" },
+      "about": "祼男照片、男性人像摄影作品集与拍摄方法"
+    }
+  ]
+}
+</script>
+</body>
+</html>
